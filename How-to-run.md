@@ -11,7 +11,7 @@ The dependencies are
 
 ## Steps
 
-### 1. Editing the file
+### Editing the file
 
 Open the project and go to the directory 
 ```
@@ -37,7 +37,7 @@ spring.datasource.password=
 
 with your database username and password
 
-### 2. Building
+### Building
 
 Now, in the base directory, run the command
 ```
@@ -46,7 +46,7 @@ mvn clean package -DskipTests
 
 to clean build the package(Ignore the unit tests for now since there are none). 
 
-### 3. Running
+### Running
 
 Navigate to the folder `target` and run the app using
 ```
